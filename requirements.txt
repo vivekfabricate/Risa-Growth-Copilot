@@ -1,0 +1,4 @@
+# Runtime needs nothing beyond the Python 3.9+ standard library.
+# Optional, only for scripts/export_seed.py (re-exporting CSV seeds from the original .xlsx):
+# pandas
+# openpyxl

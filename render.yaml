@@ -1,0 +1,23 @@
+# Render blueprint. The app is stdlib-only, so the Docker build is trivial.
+# Persistence: SQLite lives in GROWTH_DB. On Render's free plan the disk is ephemeral, so edits are lost on
+# redeploy or spin-down and the app re-seeds the original data (reset-to-original still works).
+# For edits that survive restarts, use a paid plan and uncomment the disk block.
+services:
+  - type: web
+    name: campusfest-growth-center
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: GROWTH_DB
+        value: /data/growth.db
+      - key: LLM_API_KEY        # optional: enables the LLM analyst (without it the offline router answers)
+        sync: false
+      - key: LLM_BASE_URL
+        value: https://generativelanguage.googleapis.com/v1beta/openai
+      - key: LLM_MODEL
+        value: gemini-3.5-flash-lite
+    # disk:
+    #   name: growth-data
+    #   mountPath: /data
+    #   sizeGB: 1

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusFest Growth Center</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="tabs">
+  <div class="brand"><span class="logo">&#9650;</span> CampusFest Growth Center</div>
+  <nav id="nav"></nav>
+  <div class="asof"><label for="asof">As of</label><select id="asof"></select><input type="date" id="asof-date" title="Custom date (end of that day)"></div>
+  <button id="chat-toggle" class="chat-btn" aria-expanded="true">Ask the analyst</button>
+</header>
+<div id="banner" class="banner"></div>
+<div class="layout">
+  <main id="main" tabindex="-1"></main>
+  <aside id="chat" aria-label="AI analyst">
+    <div class="chat-head"><b>Growth analyst</b><span id="chat-mode" class="badge"></span></div>
+    <div id="chat-suggest" class="suggest"></div>
+    <div id="chat-log" class="chat-log" aria-live="polite"></div>
+    <form id="chat-form" class="chat-form">
+      <textarea id="chat-input" rows="2" placeholder="Ask about the data, e.g. which channel should we stop?" aria-label="Message"></textarea>
+      <button type="submit" id="chat-send">Send</button>
+    </form>
+  </aside>
+</div>
+<div id="tip" class="tip" role="tooltip"></div>
+<dialog id="modal"></dialog>
+<script src="/app.js"></script>
+<script src="/views_a.js"></script>
+<script src="/views_b.js"></script>
+</body>
+</html>

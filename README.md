@@ -6,6 +6,8 @@ A working product built on the Attendee dataset: an analytics **dashboard**, a *
 a **plan model** for the next edition, a **data editor with reset**, and an **embedded AI analyst** that answers from the data.
 The strategy itself is in the 3-slide deck (`docs/…Attendee_Growth.pdf`); this product is the tool behind its numbers.
 
+**Live Video Demo:** https://drive.google.com/file/d/19GKHPy1Dhm6yl5kGMvdw5uNX0KGK-U0J/view?usp=drive_link
+
 ## Run it (about a minute)
 
 ```bash
